@@ -1,2 +1,45 @@
-# AI-Career-Guidance-and-Skill-Development-Agent
-An AI career assistant that helps students and professionals explore careers, find suitable career paths, identify skill gaps, build learning roadmaps, improve resumes and practise for interviews. Use it for any question about careers, skills, courses or job preparation.
+AI Career Guidance and Skill Development Agent
+
+A multi-agent AI assistant that helps students and professionals choose a career, find skill gaps and prepare for jobs.
+
+Status: project proposal and design.
+
+Problem
+
+Many learners do not know which career suits them, which skills they are missing or what to learn next. Personal mentoring is not available to everyone.
+
+Agents
+Agent	Role
+Career Knowledge	Retrieves job roles, skills and qualifications using RAG
+Career Recommendation	Suggests career paths based on the user's profile
+Skill Development	Finds skill gaps and creates a learning roadmap
+Progress and Feedback	Reviews resumes, runs mock interviews and tracks progress
+Technology Stack
+IBM watsonx Orchestrate: coordinates the agents
+Langflow: designs the agent flows
+IBM Granite (for example ibm/granite-4-h-small): reasoning and personalization
+IBM watsonx.ai: model deployment and embeddings
+watsonx.governance: AI governance
+IBM Cloud: hosting and scaling
+IBM Bob: development assistance
+Streamlit or React: dashboard
+How It Works
+The user shares education, skills, interests and goals.
+The orchestrator sends the request to the right agent.
+RAG fetches career and course data.
+Granite generates personalized guidance.
+The roadmap is updated as the user progresses.
+Data Sources
+
+O*NET, ESCO, National Career Service, SWAYAM and IBM SkillsBuild.
+
+Sample Prompt
+
+I am a 2nd year B.Tech CSE student. I know Python and want to work in data. Give me a roadmap.
+
+Responsible AI
+
+The assistant does not guarantee jobs or salaries, avoids bias and does not ask for sensitive personal details. The final decision stays with the user.
+Future Scope
+
+Job and internship matching, more Indian languages, voice and video mock interviews, mentor connect and a mobile app.
